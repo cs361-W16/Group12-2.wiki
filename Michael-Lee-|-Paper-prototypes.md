@@ -1,2 +1,2 @@
 Paper prototypes go here
-![Paper prototypes](http://imgur.com/a/AFZIR)
+[http://imgur.com/a/AFZIR](3 Paper Prototypes)
